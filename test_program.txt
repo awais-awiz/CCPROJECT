@@ -1,0 +1,80 @@
+sinf Gadi {
+
+    khaas:
+        bnao rang = "red";
+        bnao speed = 10;
+        bnao letter = 'A';
+
+    aam:
+
+        amal setSpeed(jadeed) {
+            iza (jadeed <= 0) {
+                shuff "Speed cannot be zero or negative";
+                irjaa ghalt;
+            }
+
+            iza (jadeed >= 200) {
+                shuff "Too fast!";
+                irjaa ghalt;
+            }
+
+            haza.speed = jadeed;
+            irjaa sahih;
+        }
+
+        amal getSpeed() {
+            irjaa haza.speed;
+        }
+
+        amal showInfo() {
+            shuff "Rang: ";
+            shuff haza.rang;
+
+            shuff " Speed: ";
+            shuff haza.speed;
+
+            shuff " Letter: ";
+            shuff haza.letter;
+        }
+
+    mahmi:
+        amal reset() {
+            haza.speed = 0;
+        }
+}
+
+
+
+amal farigh main() {
+
+    aam:
+        bnao x = 10;
+        bnao y = 20.5;
+        bnao z = 3e+4;
+
+        x++;
+        y--;
+        x++;
+        y--;
+
+        shuff "Values:";
+        shuff x;
+        shuff y;
+        shuff z;
+
+        iza (x == y) {
+            shuff "Equal";
+        }
+        walla_iza (x != y) {
+            shuff "Not equal";
+        }
+        walla {
+            shuff "Unknown case";
+        }
+
+        bnao g1 = jadeed Gadi();
+        g1.setSpeed(50);
+        g1.showInfo();
+
+        irjaa;
+}

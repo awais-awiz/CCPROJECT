@@ -1,0 +1,141 @@
+amal farigh main() {
+
+    bnao x = 10;
+    bnao y Line 1: IDENTIFIER -> amal
+Line 1: IDENTIFIER -> farigh
+Line 1: IDENTIFIER -> main
+Line 1: ERROR -> ( (invalid token)
+Line 1: ERROR -> ) (invalid token)
+Line 1: PUNCTUATION -> {
+Line 3: KEYWORD -> bnao
+Line 3: IDENTIFIER -> x
+Line 3: ERROR -> = (invalid token)
+Line 3: INTEGER -> 10
+Line 3: PUNCTUATION -> ;
+= 20.5;
+    bnao z = 3e+5;
+
+    dikhao "Initial vaLine 4: KEYWORD -> bnao
+Line 4: IDENTIFIER -> y
+Line 4: ERROR -> = (invalid token)
+Line 4: FLOAT -> 20.5
+Line 4: PUNCTUATION -> ;
+Line 5: KEYWORD -> bnao
+Line 5: IDENTIFIER -> z
+Line 5: ERROR -> = (invalid token)
+Line 5: EXPONENTIAL -> 3e+5
+Line 5: PUNCTUATION -> ;
+lues:";
+    dikhao x;
+    dikhao y;
+    dikhao z;
+Line 7: KEYWORD -> dikhao
+Line 7: STRING -> "Initial values:"
+Line 7: PUNCTUATION -> ;
+Line 8: KEYWORD -> dikhao
+Line 8: IDENTIFIER -> x
+Line 8: PUNCTUATION -> ;
+Line 9: KEYWORD -> dikhao
+Line 9: IDENTIFIER -> y
+Line 9: PUNCTUATION -> ;
+Line 10: KEYWORD -> dikhao
+Line 10: IDENTIFIER -> z
+Line 10: PUNCTUATION -> ;
+
+    agar (x == y) {
+        dikhao "x aur y barabLine 12: KEYWORD -> agar
+Line 12: ERROR -> ( (invalid token)
+Line 12: IDENTIFIER -> x
+Line 12: OPERATOR -> ==
+Line 12: IDENTIFIER -> y
+Line 12: ERROR -> ) (invalid token)
+Line 12: PUNCTUATION -> {
+ar hain";
+    }
+    wrnaagr (x == 10) {
+        diLine 13: KEYWORD -> dikhao
+Line 13: STRING -> "x aur y barabar hain"
+Line 13: PUNCTUATION -> ;
+Line 14: PUNCTUATION -> }
+Line 15: KEYWORD -> wrnaagr
+Line 15: ERROR -> ( (invalid token)
+Line 15: IDENTIFIER -> x
+Line 15: OPERATOR -> ==
+Line 15: INTEGER -> 10
+Line 15: ERROR -> ) (invalid token)
+Line 15: PUNCTUATION -> {
+khao "x ki value 10 hai";
+    }
+    wrna {
+       Line 16: KEYWORD -> dikhao
+Line 16: STRING -> "x ki value 10 hai"
+Line 16: PUNCTUATION -> ;
+Line 17: PUNCTUATION -> }
+Line 18: KEYWORD -> wrna
+Line 18: PUNCTUATION -> {
+ dikhao "koi condition true nahi hui";
+    }
+
+    Line 19: KEYWORD -> dikhao
+Line 19: STRING -> "koi condition true nahi hui"
+Line 19: PUNCTUATION -> ;
+Line 20: PUNCTUATION -> }
+jabtak (x < 15) {
+        dikhao x;
+        x++;
+
+Line 22: KEYWORD -> jabtak
+Line 22: ERROR -> ( (invalid token)
+Line 22: IDENTIFIER -> x
+Line 22: ERROR -> < (invalid token)
+Line 22: INTEGER -> 15
+Line 22: ERROR -> ) (invalid token)
+Line 22: PUNCTUATION -> {
+Line 23: KEYWORD -> dikhao
+Line 23: IDENTIFIER -> x
+Line 23: PUNCTUATION -> ;
+Line 24: IDENTIFIER -> x
+Line 24: OPERATOR -> ++
+Line 24: PUNCTUATION -> ;
+        agar (x == 13) {
+            torhdo;   
+  Line 26: KEYWORD -> agar
+Line 26: ERROR -> ( (invalid token)
+Line 26: IDENTIFIER -> x
+Line 26: OPERATOR -> ==
+Line 26: INTEGER -> 13
+Line 26: ERROR -> ) (invalid token)
+Line 26: PUNCTUATION -> {
+Line 27: KEYWORD -> torhdo
+Line 27: PUNCTUATION -> ;
+      }
+    }
+
+    y += 5;
+    y -= 2;
+
+    dikhaoLine 28: PUNCTUATION -> }
+Line 29: PUNCTUATION -> }
+Line 31: IDENTIFIER -> y
+Line 31: OPERATOR -> +=
+Line 31: INTEGER -> 5
+Line 31: PUNCTUATION -> ;
+Line 32: IDENTIFIER -> y
+Line 32: OPERATOR -> -=
+Line 32: INTEGER -> 2
+Line 32: PUNCTUATION -> ;
+ "Final y:";
+    dikhao y;
+
+    yelo 0;   
+}
+Line 34: KEYWORD -> dikhao
+Line 34: STRING -> "Final y:"
+Line 34: PUNCTUATION -> ;
+Line 35: KEYWORD -> dikhao
+Line 35: IDENTIFIER -> y
+Line 35: PUNCTUATION -> ;
+Line 37: KEYWORD -> yelo
+Line 37: INTEGER -> 0
+Line 37: PUNCTUATION -> ;
+Line 38: PUNCTUATION -> }
